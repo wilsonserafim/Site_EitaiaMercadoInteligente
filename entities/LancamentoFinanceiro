@@ -1,0 +1,80 @@
+{
+  "name": "LancamentoFinanceiro",
+  "type": "object",
+  "properties": {
+    "descricao": {
+      "type": "string",
+      "description": "Descri\u00e7\u00e3o do gasto"
+    },
+    "valor_total": {
+      "type": "number",
+      "description": "Valor total"
+    },
+    "data": {
+      "type": "string",
+      "format": "date",
+      "description": "Data da compra"
+    },
+    "forma_pagamento": {
+      "type": "string",
+      "enum": [
+        "Dinheiro",
+        "PIX",
+        "Cart\u00e3o de D\u00e9bito",
+        "Cart\u00e3o de Cr\u00e9dito"
+      ],
+      "default": "PIX"
+    },
+    "cartao_id": {
+      "type": "string",
+      "description": "ID do cart\u00e3o (se cart\u00e3o de cr\u00e9dito)"
+    },
+    "cartao_nome": {
+      "type": "string",
+      "description": "Nome do cart\u00e3o"
+    },
+    "parcelas": {
+      "type": "number",
+      "description": "N\u00famero de parcelas (1 = \u00e0 vista)",
+      "default": 1
+    },
+    "valor_parcela": {
+      "type": "number",
+      "description": "Valor de cada parcela"
+    },
+    "primeira_parcela": {
+      "type": "string",
+      "format": "date",
+      "description": "Vencimento da 1\u00aa parcela"
+    },
+    "categoria": {
+      "type": "string",
+      "enum": [
+        "Supermercado",
+        "A\u00e7ougue",
+        "Hortifruti",
+        "Padaria",
+        "Farm\u00e1cia",
+        "Limpeza",
+        "Outros"
+      ],
+      "default": "Supermercado"
+    },
+    "nota_fiscal_id": {
+      "type": "string",
+      "description": "V\u00ednculo com nota fiscal"
+    },
+    "estabelecimento": {
+      "type": "string"
+    },
+    "observacao": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "descricao",
+    "valor_total",
+    "data",
+    "forma_pagamento"
+  ]
+}

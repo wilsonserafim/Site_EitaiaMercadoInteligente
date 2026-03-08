@@ -1,0 +1,82 @@
+{
+  "name": "Produto",
+  "type": "object",
+  "properties": {
+    "nota_id": {
+      "type": "string",
+      "description": "ID da nota fiscal"
+    },
+    "nome_produto": {
+      "type": "string",
+      "description": "Nome do produto"
+    },
+    "marca": {
+      "type": "string",
+      "description": "Marca do produto"
+    },
+    "codigo_ean": {
+      "type": "string",
+      "description": "C\u00f3digo EAN (c\u00f3digo de barras)"
+    },
+    "codigo_interno": {
+      "type": "string",
+      "description": "C\u00f3digo interno do produto"
+    },
+    "ncm": {
+      "type": "string",
+      "description": "NCM do produto"
+    },
+    "cfop": {
+      "type": "string",
+      "description": "CFOP"
+    },
+    "quantidade": {
+      "type": "number",
+      "description": "Quantidade comprada"
+    },
+    "unidade": {
+      "type": "string",
+      "description": "Unidade (UN, KG, LT etc)"
+    },
+    "valor_unitario": {
+      "type": "number",
+      "description": "Valor unit\u00e1rio"
+    },
+    "valor_total": {
+      "type": "number",
+      "description": "Valor total do item"
+    },
+    "desconto": {
+      "type": "number",
+      "description": "Desconto aplicado"
+    },
+    "acrescimo": {
+      "type": "number",
+      "description": "Acr\u00e9scimo"
+    },
+    "imposto_icms": {
+      "type": "number",
+      "description": "ICMS"
+    },
+    "imposto_pis": {
+      "type": "number",
+      "description": "PIS"
+    },
+    "imposto_cofins": {
+      "type": "number",
+      "description": "COFINS"
+    },
+    "estabelecimento": {
+      "type": "string",
+      "description": "Nome do estabelecimento"
+    },
+    "data_compra": {
+      "type": "string",
+      "format": "date",
+      "description": "Data da compra"
+    }
+  },
+  "required": [
+    "nome_produto"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "name": "NotaFiscal",
+  "type": "object",
+  "properties": {
+    "numero_nota": {
+      "type": "string",
+      "description": "N\u00famero da nota fiscal"
+    },
+    "serie": {
+      "type": "string",
+      "description": "S\u00e9rie da nota"
+    },
+    "chave_acesso": {
+      "type": "string",
+      "description": "Chave de acesso da NFC-e"
+    },
+    "data_compra": {
+      "type": "string",
+      "format": "date",
+      "description": "Data da compra"
+    },
+    "hora_compra": {
+      "type": "string",
+      "description": "Hora da compra"
+    },
+    "valor_total": {
+      "type": "number",
+      "description": "Valor total da nota"
+    },
+    "forma_pagamento": {
+      "type": "string",
+      "description": "Forma de pagamento"
+    },
+    "cpf_consumidor": {
+      "type": "string",
+      "description": "CPF do consumidor"
+    },
+    "estabelecimento": {
+      "type": "string",
+      "description": "Nome do estabelecimento"
+    },
+    "cnpj": {
+      "type": "string",
+      "description": "CNPJ do estabelecimento"
+    },
+    "endereco": {
+      "type": "string",
+      "description": "Endere\u00e7o completo"
+    },
+    "cidade": {
+      "type": "string",
+      "description": "Cidade"
+    },
+    "estado": {
+      "type": "string",
+      "description": "Estado (UF)"
+    },
+    "link_nfce": {
+      "type": "string",
+      "description": "Link original da NFC-e"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "importada",
+        "processando",
+        "erro",
+        "editada"
+      ],
+      "default": "processando"
+    }
+  },
+  "required": [
+    "link_nfce"
+  ]
+}

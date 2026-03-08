@@ -1,0 +1,42 @@
+{
+  "name": "Cartao",
+  "type": "object",
+  "properties": {
+    "nome": {
+      "type": "string",
+      "description": "Nome do cart\u00e3o ou banco"
+    },
+    "bandeira": {
+      "type": "string",
+      "enum": [
+        "Visa",
+        "Mastercard",
+        "Elo",
+        "American Express",
+        "Hipercard",
+        "Outro"
+      ],
+      "default": "Visa"
+    },
+    "ultimos_digitos": {
+      "type": "string",
+      "description": "\u00daltimos 4 d\u00edgitos"
+    },
+    "dia_vencimento": {
+      "type": "number",
+      "description": "Dia do vencimento da fatura (1-31)"
+    },
+    "limite": {
+      "type": "number",
+      "description": "Limite do cart\u00e3o"
+    },
+    "cor": {
+      "type": "string",
+      "default": "emerald"
+    }
+  },
+  "required": [
+    "nome",
+    "dia_vencimento"
+  ]
+}

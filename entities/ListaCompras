@@ -1,0 +1,56 @@
+{
+  "name": "ListaCompras",
+  "type": "object",
+  "properties": {
+    "nome": {
+      "type": "string",
+      "description": "Nome da lista"
+    },
+    "itens": {
+      "type": "array",
+      "description": "Itens da lista de compras",
+      "items": {
+        "type": "object",
+        "properties": {
+          "nome_produto": {
+            "type": "string"
+          },
+          "quantidade_sugerida": {
+            "type": "number"
+          },
+          "unidade": {
+            "type": "string"
+          },
+          "ultimo_preco": {
+            "type": "number"
+          },
+          "menor_preco": {
+            "type": "number"
+          },
+          "melhor_local": {
+            "type": "string"
+          },
+          "marcado": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "total_estimado": {
+      "type": "number",
+      "description": "Total estimado da compra"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "ativa",
+        "concluida",
+        "arquivada"
+      ],
+      "default": "ativa"
+    }
+  },
+  "required": [
+    "nome"
+  ]
+}

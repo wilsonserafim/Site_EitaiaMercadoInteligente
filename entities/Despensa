@@ -1,0 +1,39 @@
+{
+  "name": "Despensa",
+  "type": "object",
+  "properties": {
+    "nome_produto": {
+      "type": "string",
+      "description": "Nome do produto"
+    },
+    "quantidade_atual": {
+      "type": "number",
+      "description": "Quantidade atual em estoque"
+    },
+    "unidade": {
+      "type": "string",
+      "description": "Unidade de medida (UN, KG, LT etc)"
+    },
+    "quantidade_minima": {
+      "type": "number",
+      "description": "N\u00edvel m\u00ednimo de estoque para alerta",
+      "default": 1
+    },
+    "ultimo_preco": {
+      "type": "number",
+      "description": "\u00daltimo pre\u00e7o registrado"
+    },
+    "categoria": {
+      "type": "string",
+      "description": "Categoria do produto"
+    },
+    "data_ultima_compra": {
+      "type": "string",
+      "format": "date",
+      "description": "Data da \u00faltima compra"
+    }
+  },
+  "required": [
+    "nome_produto"
+  ]
+}
